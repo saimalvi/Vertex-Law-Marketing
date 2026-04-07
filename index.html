@@ -164,30 +164,34 @@
 </div>
 </div>
 
-<div class="mstep-form" id="mstepForm">
+<form class="mstep-form" id="mstepForm" action="https://formsubmit.co/saim.alvi103@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="New Quote Request - Vertex Law Marketing">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="https://www.vertexlawmarketing.com/index.html#consultation">
+<input type="hidden" name="_template" value="table">
 
 <!-- STEP 1 -->
 <div class="mstep-panel active" id="panel1">
 <div class="f-row">
-<div><label>First Name<span class="req">*</span></label><input placeholder="First Name" required></div>
-<div><label>Last Name<span class="req">*</span></label><input placeholder="Last Name"></div>
+<div><label>First Name<span class="req">*</span></label><input name="First Name" placeholder="First Name" required></div>
+<div><label>Last Name<span class="req">*</span></label><input name="Last Name" placeholder="Last Name"></div>
 </div>
 <div class="f-row single">
-<div><label>Law Firm Name<span class="req">*</span></label><input placeholder="Law Firm Name"></div>
+<div><label>Law Firm Name<span class="req">*</span></label><input name="Law Firm Name" placeholder="Law Firm Name" required></div>
 </div>
 <div class="f-row">
-<div><label>Email<span class="req">*</span></label><input type="email" placeholder="Email"></div>
-<div><label>Phone<span class="req">*</span></label><input type="tel" placeholder="Phone"></div>
+<div><label>Email<span class="req">*</span></label><input type="email" name="Email" placeholder="Email" required></div>
+<div><label>Phone<span class="req">*</span></label><input type="tel" name="Phone" placeholder="Phone" required></div>
 </div>
 <div class="f-row">
-<div><label>City<span class="req">*</span></label><input placeholder="City"></div>
-<div><label>State<span class="req">*</span></label><select><option value="">Select State</option><option>Alabama</option><option>Alaska</option><option>Arizona</option><option>Arkansas</option><option>California</option><option>Colorado</option><option>Connecticut</option><option>Delaware</option><option>Florida</option><option>Georgia</option><option>Hawaii</option><option>Idaho</option><option>Illinois</option><option>Indiana</option><option>Iowa</option><option>Kansas</option><option>Kentucky</option><option>Louisiana</option><option>Maine</option><option>Maryland</option><option>Massachusetts</option><option>Michigan</option><option>Minnesota</option><option>Mississippi</option><option>Missouri</option><option>Montana</option><option>Nebraska</option><option>Nevada</option><option>New Hampshire</option><option>New Jersey</option><option>New Mexico</option><option>New York</option><option>North Carolina</option><option>North Dakota</option><option>Ohio</option><option>Oklahoma</option><option>Oregon</option><option>Pennsylvania</option><option>Rhode Island</option><option>South Carolina</option><option>South Dakota</option><option>Tennessee</option><option>Texas</option><option>Utah</option><option>Vermont</option><option>Virginia</option><option>Washington</option><option>West Virginia</option><option>Wisconsin</option><option>Wyoming</option></select></div>
+<div><label>City<span class="req">*</span></label><input name="City" placeholder="City" required></div>
+<div><label>State<span class="req">*</span></label><select name="State"><option value="">Select State</option><option>Alabama</option><option>Alaska</option><option>Arizona</option><option>Arkansas</option><option>California</option><option>Colorado</option><option>Connecticut</option><option>Delaware</option><option>Florida</option><option>Georgia</option><option>Hawaii</option><option>Idaho</option><option>Illinois</option><option>Indiana</option><option>Iowa</option><option>Kansas</option><option>Kentucky</option><option>Louisiana</option><option>Maine</option><option>Maryland</option><option>Massachusetts</option><option>Michigan</option><option>Minnesota</option><option>Mississippi</option><option>Missouri</option><option>Montana</option><option>Nebraska</option><option>Nevada</option><option>New Hampshire</option><option>New Jersey</option><option>New Mexico</option><option>New York</option><option>North Carolina</option><option>North Dakota</option><option>Ohio</option><option>Oklahoma</option><option>Oregon</option><option>Pennsylvania</option><option>Rhode Island</option><option>South Carolina</option><option>South Dakota</option><option>Tennessee</option><option>Texas</option><option>Utah</option><option>Vermont</option><option>Virginia</option><option>Washington</option><option>West Virginia</option><option>Wisconsin</option><option>Wyoming</option></select></div>
 </div>
 <div class="mstep-footer">
 <div class="req-text"><span>*</span>Required</div>
 <div class="mstep-footer-right">
 <span class="step-text">Step 1 of 3</span>
-<button class="mstep-next" onclick="goStep(2)">Next <span>&rsaquo;</span></button>
+<button type="button" class="mstep-next" onclick="goStep(2)">Next <span>&rsaquo;</span></button>
 </div>
 </div>
 </div>
@@ -195,26 +199,26 @@
 <!-- STEP 2 -->
 <div class="mstep-panel" id="panel2">
 <div class="f-row single">
-<div><label>Please list your current website</label><input type="url" placeholder="https://www.yourlawfirm.com"></div>
+<div><label>Please list your current website</label><input type="url" name="Website" placeholder="https://www.yourlawfirm.com"></div>
 </div>
 <div class="f-row single">
-<div><label>Are you currently using a provider? If so, which one?</label><input placeholder="Current provider name"></div>
+<div><label>Are you currently using a provider? If so, which one?</label><input name="Current Provider" placeholder="Current provider name"></div>
 </div>
 <div>
 <label>Which services are you interested in? (Click all that apply)</label>
 <div class="mstep-checks">
-<label><input type="checkbox"> SEO</label>
-<label><input type="checkbox"> Web Design</label>
-<label><input type="checkbox"> Facebook Marketing</label>
-<label><input type="checkbox"> Google Ads</label>
+<label><input type="checkbox" name="Services" value="SEO"> SEO</label>
+<label><input type="checkbox" name="Services" value="Web Design"> Web Design</label>
+<label><input type="checkbox" name="Services" value="Facebook Marketing"> Facebook Marketing</label>
+<label><input type="checkbox" name="Services" value="Google Ads"> Google Ads</label>
 </div>
 </div>
 <div class="mstep-footer">
 <div class="req-text"><span>*</span>Required</div>
 <div class="mstep-footer-right">
-<button class="mstep-back" onclick="goStep(1)">&lsaquo; Back</button>
+<button type="button" class="mstep-back" onclick="goStep(1)">&lsaquo; Back</button>
 <span class="step-text">Step 2 of 3</span>
-<button class="mstep-next" onclick="goStep(3)">Next <span>&rsaquo;</span></button>
+<button type="button" class="mstep-next" onclick="goStep(3)">Next <span>&rsaquo;</span></button>
 </div>
 </div>
 </div>
@@ -222,29 +226,29 @@
 <!-- STEP 3 -->
 <div class="mstep-panel" id="panel3">
 <div class="f-row single">
-<div><label>What are the main goals for your website?</label><textarea placeholder="Tell us about your goals..."></textarea></div>
+<div><label>What are the main goals for your website?</label><textarea name="Goals" placeholder="Tell us about your goals..."></textarea></div>
 </div>
 <div class="f-row single">
-<div><label>How did you hear about us?</label><input placeholder="Google, referral, social media..."></div>
+<div><label>How did you hear about us?</label><input name="How Did You Hear" placeholder="Google, referral, social media..."></div>
 </div>
 <div class="f-row single">
-<div><label>Additional comments</label><textarea placeholder="Anything else you'd like us to know?" style="min-height:70px"></textarea></div>
+<div><label>Additional comments</label><textarea name="Additional Comments" placeholder="Anything else you'd like us to know?" style="min-height:70px"></textarea></div>
 </div>
 <div class="f-row single">
-<div><label>Send text messages to:</label><input type="tel" placeholder="Phone number for SMS"></div>
+<div><label>Send text messages to:</label><input type="tel" name="SMS Number" placeholder="Phone number for SMS"></div>
 </div>
-<div class="mstep-consent"><input type="checkbox"><span>Receive our free law firm marketing newsletter</span></div>
+<div class="mstep-consent"><input type="checkbox" name="Newsletter" value="Yes"><span>Receive our free law firm marketing newsletter</span></div>
 <div class="mstep-footer">
 <div class="req-text"><span>*</span>Required</div>
 <div class="mstep-footer-right">
-<button class="mstep-back" onclick="goStep(2)">&lsaquo; Back</button>
+<button type="button" class="mstep-back" onclick="goStep(2)">&lsaquo; Back</button>
 <span class="step-text">Step 3 of 3</span>
-<button class="mstep-next" onclick="submitForm()" id="submitBtn">Submit <span>&rsaquo;</span></button>
+<button type="submit" class="mstep-next" id="submitBtn">Submit <span>&rsaquo;</span></button>
 </div>
 </div>
 </div>
 
-</div>
+</form>
 </div></section>
 <section class="bottom-cta"><div class="container"><h2>Ready for law firm marketing that actually works?</h2><p>Schedule a free, zero obligation consultation with one of our senior consultants today.</p><div class="bottom-cta-links"><a href="free-consultation.html" class="btn-primary">Schedule a free strategy session</a></div></div></section>
 <footer class="footer"><div class="container"><div class="footer-grid">
@@ -259,7 +263,6 @@ function goStep(n){
   document.getElementById('stepLabel').textContent='Step '+n+' of 3';
   for(var i=1;i<=3;i++){var d=document.getElementById('dot'+i);if(i<=n)d.classList.add('active');else d.classList.remove('active')}
 }
-function submitForm(){var b=document.getElementById('submitBtn');b.textContent='\u2713 Submitted!';b.style.background='#2d6a2e';b.disabled=true}
 </script><script>
 (function(){
   var ham=document.querySelector('.hamburger');
